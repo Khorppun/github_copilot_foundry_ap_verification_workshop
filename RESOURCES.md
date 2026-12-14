@@ -19,6 +19,12 @@
 
 ### Official documentation
 
+- [FastAPI: First Steps](https://fastapi.tiangolo.com/tutorial/first-steps/)
+  Use for: API routes and JSON responses.
+- [Vite: server.proxy](https://vite.dev/config/server-options#server-proxy)
+  Use for: forwarding frontend development requests to the backend.
+- [SQLite: In-Memory Databases](https://www.sqlite.org/inmemorydb.html)
+  Use for: `:memory:` lifetime and connection scope.
 - [GitHub: Codespaces idle timeout](https://docs.github.com/en/codespaces/setting-your-user-preferences/setting-your-timeout-period-for-github-codespaces)
   Use for: when the timeout takes effect, organization limits and compute usage.
 - [VS Code: Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills)
